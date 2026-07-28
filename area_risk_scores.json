@@ -1,0 +1,192 @@
+{
+  "Ajni": {
+    "lat": 21.122,
+    "lng": 79.083,
+    "safety_score": 41.79,
+    "danger_score": 58.21,
+    "risk_level": "Medium",
+    "total_crimes": 148,
+    "avg_risk_score": 80.26,
+    "avg_lighting": 5.93,
+    "avg_police_km": 2.23,
+    "avg_hospital_km": 2.43,
+    "night_crime_ratio": 0.5,
+    "police_station": {
+      "name": "Ajni Police Station",
+      "lat": 21.123,
+      "lng": 79.115,
+      "phone": "0712-2443400"
+    }
+  },
+  "Dharampeth": {
+    "lat": 21.134,
+    "lng": 79.061,
+    "safety_score": 30.24,
+    "danger_score": 69.76,
+    "risk_level": "High",
+    "total_crimes": 135,
+    "avg_risk_score": 79.91,
+    "avg_lighting": 5.74,
+    "avg_police_km": 2.48,
+    "avg_hospital_km": 2.8,
+    "night_crime_ratio": 0.385,
+    "police_station": {
+      "name": "Dharampeth Police Station",
+      "lat": 21.131,
+      "lng": 79.058,
+      "phone": "0712-2552611"
+    }
+  },
+  "Ganeshpeth": {
+    "lat": 21.151,
+    "lng": 79.099,
+    "safety_score": 55.09,
+    "danger_score": 44.91,
+    "risk_level": "Medium",
+    "total_crimes": 130,
+    "avg_risk_score": 79.78,
+    "avg_lighting": 6.08,
+    "avg_police_km": 2.23,
+    "avg_hospital_km": 2.67,
+    "night_crime_ratio": 0.515,
+    "police_station": {
+      "name": "Ganeshpeth Police Station",
+      "lat": 21.143,
+      "lng": 79.094,
+      "phone": "0712-2723300"
+    }
+  },
+  "Jaripatka": {
+    "lat": 21.181,
+    "lng": 79.092,
+    "safety_score": 42.22,
+    "danger_score": 57.78,
+    "risk_level": "Medium",
+    "total_crimes": 157,
+    "avg_risk_score": 78.75,
+    "avg_lighting": 5.72,
+    "avg_police_km": 2.26,
+    "avg_hospital_km": 2.59,
+    "night_crime_ratio": 0.312,
+    "police_station": {
+      "name": "Jaripatka Police Station",
+      "lat": 21.179,
+      "lng": 79.091,
+      "phone": "0712-2746622"
+    }
+  },
+  "Kotwali": {
+    "lat": 21.149,
+    "lng": 79.091,
+    "safety_score": 67.16,
+    "danger_score": 32.84,
+    "risk_level": "Low",
+    "total_crimes": 143,
+    "avg_risk_score": 77.52,
+    "avg_lighting": 6.27,
+    "avg_police_km": 2.38,
+    "avg_hospital_km": 2.7,
+    "night_crime_ratio": 0.406,
+    "police_station": {
+      "name": "Kotwali Police Station",
+      "lat": 21.148,
+      "lng": 79.09,
+      "phone": "0712-2724488"
+    }
+  },
+  "Lakadganj": {
+    "lat": 21.146,
+    "lng": 79.114,
+    "safety_score": 33.15,
+    "danger_score": 66.85,
+    "risk_level": "High",
+    "total_crimes": 149,
+    "avg_risk_score": 79.67,
+    "avg_lighting": 5.79,
+    "avg_police_km": 2.23,
+    "avg_hospital_km": 2.7,
+    "night_crime_ratio": 0.463,
+    "police_station": {
+      "name": "Lakadganj Police Station",
+      "lat": 21.157,
+      "lng": 79.096,
+      "phone": "0712-2726611"
+    }
+  },
+  "Nandanvan": {
+    "lat": 21.138,
+    "lng": 79.128,
+    "safety_score": 56.21,
+    "danger_score": 43.79,
+    "risk_level": "Medium",
+    "total_crimes": 151,
+    "avg_risk_score": 77.27,
+    "avg_lighting": 6.3,
+    "avg_police_km": 2.6,
+    "avg_hospital_km": 2.63,
+    "night_crime_ratio": 0.411,
+    "police_station": {
+      "name": "Nandanvan Police Station",
+      "lat": 21.138,
+      "lng": 79.128,
+      "phone": "0712-2443311"
+    }
+  },
+  "Pratap Nagar": {
+    "lat": 21.107,
+    "lng": 79.053,
+    "safety_score": 26.55,
+    "danger_score": 73.45,
+    "risk_level": "High",
+    "total_crimes": 160,
+    "avg_risk_score": 79.12,
+    "avg_lighting": 6.15,
+    "avg_police_km": 2.48,
+    "avg_hospital_km": 2.76,
+    "night_crime_ratio": 0.537,
+    "police_station": {
+      "name": "Pratap Nagar Police Station",
+      "lat": 21.126,
+      "lng": 79.073,
+      "phone": "0712-2524400"
+    }
+  },
+  "Sadar": {
+    "lat": 21.1701,
+    "lng": 79.0845,
+    "safety_score": 47.58,
+    "danger_score": 52.42,
+    "risk_level": "Medium",
+    "total_crimes": 142,
+    "avg_risk_score": 78.23,
+    "avg_lighting": 5.84,
+    "avg_police_km": 2.44,
+    "avg_hospital_km": 2.71,
+    "night_crime_ratio": 0.338,
+    "police_station": {
+      "name": "Sadar Police Station",
+      "lat": 21.147,
+      "lng": 79.083,
+      "phone": "0712-2533100"
+    }
+  },
+  "Sitabuldi": {
+    "lat": 21.1458,
+    "lng": 79.0882,
+    "safety_score": 55.19,
+    "danger_score": 44.81,
+    "risk_level": "Medium",
+    "total_crimes": 119,
+    "avg_risk_score": 79.73,
+    "avg_lighting": 5.83,
+    "avg_police_km": 2.34,
+    "avg_hospital_km": 2.61,
+    "night_crime_ratio": 0.412,
+    "police_station": {
+      "name": "Sitabuldi Police Station",
+      "lat": 21.149,
+      "lng": 79.087,
+      "phone": "0712-2722299"
+    }
+  }
+}
